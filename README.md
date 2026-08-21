@@ -86,19 +86,6 @@ An AI-powered mock interview platform that simulates real interview scenarios an
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mukundkumar2153&show_icons=true&theme=default&hide_border=true&title_color=1F3864&icon_color=1F3864" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mukundkumar2153&hide_border=true&background=FFFFFF&ring=1F3864&fire=1F3864" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukundkumar2153&layout=compact&hide_border=true&title_color=1F3864&text_color=333333" width="45%" />
-</p>
-
----
-
 ### 📫 Let's Connect
 
 <p align="center">
