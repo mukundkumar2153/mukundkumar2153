@@ -1,196 +1,97 @@
-<!-- Animated Wave Header -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Mukund%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Data%20Science%20%7C%20Product%20Builder&descAlignY=60&descSize=18&animation=fadeIn" alt="Mukund Kumar Header" />
-</p>
+<h1 align="center">Hi there, I'm Mukund Kumar 👋</h1>
 
-<!-- Typing Effect (High-contrast for both Dark & Light Mode) -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+production-grade+apps,+end+to+end;React+%E2%80%A2+Node.js+%E2%80%A2+Supabase+%E2%80%A2+PostgreSQL;E-Commerce+%7C+E2EE+Chat+%7C+OTT+Streaming+%7C+AI;B.Tech+AI+%26+DS+%7C+Published+IJEDR+Researcher" alt="Typing SVG" />
-</p>
-
-<!-- Social & Contact Badges -->
-<p align="center">
-  <a href="https://linkedin.com/in/mukund-kumar-642276426" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mukundkumar2153@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <!-- Uncomment when your portfolio is live
-  <a href="https://mukund-port.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  -->
-</p>
-
-<br />
-
-## 🧑‍💻 About Me
-
-I'm a **Full-Stack Developer** pursuing a **B.Tech in AI & Data Science** who enjoys turning ideas into complete, deployed products — from PostgreSQL schemas and secure authentication to real-time systems and polished UIs.
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <h3>🚀 6+</h3>
-        <sub><b>Live Full-Stack Products</b><br/>Built end-to-end solo</sub>
-      </td>
-      <td align="center" width="25%">
-        <h3>🎓 91.5%</h3>
-        <sub><b>Diploma in AI & ML</b><br/>Currently B.Tech (AI & DS)</sub>
-      </td>
-      <td align="center" width="25%">
-        <h3>📝 IJEDR</h3>
-        <sub><b>Published Research</b><br/>Peer-reviewed paper</sub>
-      </td>
-      <td align="center" width="25%">
-        <h3>🔒 WaveChat</h3>
-        <sub><b>Flagship Build</b><br/>E2EE Real-Time Chat</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br />
-
-## 🛠️ Tech Stack
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="160"><b>Languages</b></td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=js,py,html,css" alt="Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Frontend</b></td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=react,vite,figma" alt="Frontend" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Backend</b></td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="Backend" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Databases & BaaS</b></td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=supabase,firebase,mysql,mongodb" alt="Databases and BaaS" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Tools</b></td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br />
-
-## 🚀 Featured Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔒 WaveChat</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Flagship_Build-3ECF8E?style=flat-square" alt="Flagship Build" />
-        <a href="https://chat-web-application-dun.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
-      </p>
-      <p>WhatsApp-style real-time chat with genuine <b>end-to-end encryption (libsodium)</b> where the backend only stores ciphertext. Includes multi-device key recovery and Supabase Realtime delivery.</p>
-      <p><b>🚧 Next up:</b> Group chat, stories &amp; WebRTC video calling.</p>
-      <p><code>React</code> <code>Vite</code> <code>Supabase</code> <code>libsodium</code> <code>WebRTC</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 MyStore</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Live-22C55E?style=flat-square" alt="Live" />
-        <a href="https://ecommerceapp-brown-xi.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
-      </p>
-      <p>Full-stack e-commerce platform with separate <b>customer &amp; admin portals</b> — catalog, wishlist, cart, order tracking, and a real-time analytics dashboard. Secured with <b>Razorpay</b> OTP checkout.</p>
-      <p><b>Payments:</b> Cards, Netbanking, Wallets &amp; Pay Later.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>Supabase</code> <code>Razorpay</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎬 NOVA OTT</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Live-22C55E?style=flat-square" alt="Live" />
-        <a href="https://nova-ott-web-application.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
-      </p>
-      <p>Netflix-style streaming platform built from scratch with a custom <b>PostgreSQL schema, Row-Level Security (RLS)</b>, and storage buckets. Features multi-provider OAuth + Email OTP and trailer playback.</p>
-      <p><b>Auth:</b> Google, GitHub, Facebook, X &amp; Email OTP.</p>
-      <p><code>React</code> <code>Supabase</code> <code>PostgreSQL</code> <code>RLS</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 InterviewAI</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Live-22C55E?style=flat-square" alt="Live" />
-        <a href="https://ai-interviews-project-three.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
-      </p>
-      <p>AI-powered mock interview simulator designed to go beyond static question banks. Runs realistic interview scenarios and generates <b>structured, actionable feedback</b> to sharpen responses.</p>
-      <p><b>Focus:</b> Practical, real-world interview readiness.</p>
-      <p><code>React</code> <code>AI/ML</code> <code>Full-Stack</code></p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-## 🎯 What I Focus On
-
-- 🔐 **Security & Real-Time Systems** — End-to-end encryption, RLS policies, WebRTC, and live state sync
-- 🏗️ **End-to-End Product Ownership** — System design, database modeling, APIs, auth, deployment, and UI craft
-- 🧠 **AI-Powered Experiences** — Turning AI/ML concepts into useful tools people can actually use
-
-<!--
-## 📊 GitHub Activity
-(Uncomment this block and replace YOUR_GITHUB_USERNAME with your actual GitHub username!)
+<h3 align="center">🚀 Full-Stack Developer | Building real products, end to end</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
--->
-
-<br />
-
-## 📫 Let's Connect
-
-<p align="center">
-  I'm always open to interesting collaborations, product discussions, and engineering opportunities.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=1F3864&center=true&vCenter=true&width=600&lines=React+%2B+Node.js+%2B+Supabase+Developer;I+build+full-stack+apps+from+scratch;E-Commerce+%7C+Real-Time+Chat+%7C+Streaming+%7C+AI;Always+shipping+%E2%80%94+always+learning" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mukund-kumar-642276426" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mukundkumar2153@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <!-- <a href="https://mukund-port.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1F3864?style=for-the-badge&logo=vercel&logoColor=white" /></a> -->
+  <a href="https://linkedin.com/in/mukund-kumar-642276426"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mukundkumar2153@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center"><i>⭐ Thanks for stopping by — feel free to explore my repositories!</i></p>
+---
 
-<!-- Animated Wave Footer -->
+### 🧑‍💻 About Me
+
+- 🎓 Pursuing **B.Tech in AI & Data Science**, Diploma in AI & ML with **91.5%**
+- 🛠️ I independently designed, built, and deployed **6 live full-stack products** — from architecture to deployment
+- 💡 I love turning an idea into a working, production-grade app — database, auth, backend, and polished UI, all by myself
+- 📝 Published research paper in **IJEDR** (International Journal of Engineering Development and Research)
+- 🔭 Currently deep in **WaveChat** — a real-time, end-to-end encrypted chat app (flagship build)
+- ⚡ Fun fact: I don't just build features — I build the *whole product*, front to back
+
+---
+
+### 🧰 Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+#### 🛒 [MyStore — Full-Stack E-Commerce Platform](https://ecommerceapp-brown-xi.vercel.app)
+`Node.js` `Express` `Supabase` `Razorpay`
+Full-stack e-commerce app with separate customer & admin experiences — product catalog, wishlist, cart, and order tracking. Integrated Razorpay for secure OTP-based checkout (cards, netbanking, wallets, pay later) plus a real-time admin analytics dashboard.
+
+#### 🔒 [WaveChat — Real-Time Encrypted Chat App](https://chat-web-application-dun.vercel.app)
+`React` `Vite` `Supabase` `WebRTC`
+WhatsApp-style real-time chat with genuine **end-to-end encryption (libsodium)** — the backend only ever stores ciphertext. Features multi-device key recovery and Supabase Realtime-based delivery. 🚧 Actively evolving into group chat, stories, and video calling.
+
+#### 🎬 [NOVA OTT — Netflix-Style Streaming Platform](https://nova-ott-web-application.vercel.app)
+`React` `Supabase` `JavaScript`
+Full-stack OTT platform built from scratch — custom PostgreSQL schema, row-level security, and storage buckets for media. Multi-provider auth (Google, GitHub, Facebook, X, email OTP) and a fully responsive, multi-language content catalog with trailer playback.
+
+#### 🤖 [InterviewAI — AI-Powered Mock Interview Platform](https://ai-interviews-project-three.vercel.app)
+`React` `AI/ML`
+An AI-powered mock interview platform that simulates real interview scenarios and delivers structured, actionable feedback — built to make interview practice genuinely useful, not just another static question bank.
+
+---
+
+### 📫 Let's Connect
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A8A,100:0F172A&height=120&section=footer" alt="Footer Wave" />
+  <a href="https://linkedin.com/in/mukund-kumar-642276426"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mukundkumar2153@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <!-- <a href="https://mukund-port.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" /></a> -->
 </p>
+
+<p align="center"><i>⭐ Thanks for stopping by — feel free to explore my repos!</i></p>
